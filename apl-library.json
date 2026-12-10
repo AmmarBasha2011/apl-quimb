@@ -3,7 +3,7 @@
  "package": "quimb",
  "version": "1.0.0",
  "title": "مكتبة quimb للغة APL",
- "description": "مكتبة quimb للغة APL. كلمات عربية للغة APL تلف حزمة quimb.",
+ "description": "حساب معلومات الكم والأنظمة المتعدّدة الأجسام بأسماء عربية: الشبكات والتطوّر.",
  "entry": "quimb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
